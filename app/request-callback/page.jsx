@@ -9,7 +9,7 @@ import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Label } from '@/components/ui/label'
 import { Checkbox } from '@/components/ui/checkbox'
-import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { Badge } from '@/components/ui/badge'
 
 const servicesList = [
@@ -210,18 +210,24 @@ export default function RequestCallbackPage() {
                 {/* 3. Source */}
                 <div className="space-y-6">
                   <h2 className="text-2xl font-bold text-gray-900 border-b pb-2">How did you hear of us?</h2>
-                  <RadioGroup 
-                    value={formData.source} 
-                    onValueChange={(val) => setFormData(prev => ({...prev, source: val}))}
-                    className="grid grid-cols-2 md:grid-cols-3 gap-4"
-                  >
-                    {sourceOptions.map((source, index) => (
-                      <div key={index} className="flex items-center space-x-2">
-                        <RadioGroupItem value={source} id={`source-${index}`} className="text-[#02154F] border-gray-300" />
-                        <Label htmlFor={`source-${index}`} className="cursor-pointer font-medium text-gray-700">{source}</Label>
-                      </div>
-                    ))}
-                  </RadioGroup>
+                  <div className="space-y-2">
+                    <Select
+                      value={formData.source}
+                      onValueChange={(val) => setFormData(prev => ({...prev, source: val}))}
+                      required
+                    >
+                      <SelectTrigger className="w-full bg-gray-50 focus:bg-white border-gray-300 focus:border-[#02154F] focus:ring-[#02154F]">
+                        <SelectValue placeholder="---- Select Option ----" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {sourceOptions.map((source, index) => (
+                          <SelectItem key={index} value={source}>
+                            {source}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
                 </div>
 
                 {/* 4. Requirements Overview */}

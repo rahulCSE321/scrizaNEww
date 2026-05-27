@@ -127,9 +127,7 @@ export default function PricingPage() {
     } else if (pkg.color === "secondary") {
       headerBgClass = "bg-[#FE344C]";
     } else if (pkg.color === "accent") {
-      headerBgClass = "bg-[#FFDF00]";
-      headerTextClass = "text-[#02154F]";
-      headerSubTextClass = "text-[#02154F]/80";
+      headerBgClass = "bg-[#02154F]";
     }
 
     return (
@@ -200,9 +198,9 @@ export default function PricingPage() {
 
     return (
       <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6">
-        {/* Backdrop matching the brand color #02154F */}
+        {/* Backdrop overlay */}
         <div 
-          className="absolute inset-0 bg-[#02154F]"
+          className="absolute inset-0 bg-black/60 backdrop-blur-sm"
           onClick={onClose}
         ></div>
         
@@ -211,7 +209,7 @@ export default function PricingPage() {
           {/* Header */}
           <div className="text-center mb-8 px-4 w-full">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
-              Get Full <span className="text-[#FFDF00]">{pkg.title}</span> Package Details
+              Get Full <span className="text-[#FE344C]">{pkg.title}</span> Package Details
             </h2>
             <p className="text-white/90 text-sm sm:text-base font-medium max-w-2xl mx-auto">
               Fill in your details and we'll send your complete package info instantly — pricing, features & offers.

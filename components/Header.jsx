@@ -60,6 +60,8 @@ export default function ModernHeader({ currentPage = "home" }) {
     return segment
       .replace(/-/g, ' ')
       .replace(/\b\w/g, (c) => c.toUpperCase())
+      .replace(/\bUi Ux\b/i, 'UI/UX')
+      .replace(/\bAi\b/g, 'AI')
   }
 
   const coreServiceSlugs = new Set([

@@ -40,7 +40,7 @@ export default function IndustriesSection() {
   return (
     <section className="py-16 md:py-24 bg-[#FAFAFA] relative overflow-hidden">
       <div className="container mx-auto px-4 max-w-7xl relative z-10">
-        
+
         {/* Header Elements - Flex layout to push navigation to the right */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div className="flex flex-col items-start text-left">
@@ -48,11 +48,11 @@ export default function IndustriesSection() {
               <div className="w-2 h-2 rounded-full bg-[#FE344C] animate-pulse"></div>
               <span>Our Expertise</span>
             </div>
-            
+
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#02154F] mb-6">
               Industries We <span className="text-[#FE344C]">Serve</span>
             </h2>
-            
+
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl font-light leading-relaxed">
               Delivering specialized software solutions across diverse sectors with deep industry expertise.
             </p>
@@ -112,7 +112,7 @@ export default function IndustriesSection() {
 
         {/* Footer Elements */}
         <div className="text-center flex flex-col items-center pt-8 border-t border-gray-200">
-          <p className="text-gray-600 mb-8 font-medium">
+          <p className="text-gray-600 mb-8 font-medium text-xl">
             Don't see your industry? We work across many more sectors.
           </p>
           <Link href="/pricing">

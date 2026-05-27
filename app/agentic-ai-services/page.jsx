@@ -94,11 +94,11 @@ export default function AgenticAIServicesPage() {
                                     <span>Start Your Agentic AI Project</span><ArrowRight className="w-5 h-5" />
                                 </button>
                             </Link>
-                            <a href="https://wa.me/919116011899" target="_blank" rel="noopener noreferrer">
+                            {/* <a href="https://wa.me/919116011899" target="_blank" rel="noopener noreferrer">
                                 <button className="w-full sm:w-auto bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold py-4 px-8 rounded-full shadow-lg transition-transform duration-300 transform hover:scale-105 flex items-center justify-center space-x-2">
                                     <Phone className="w-5 h-5" /><span>Talk To AI Agent Experts</span>
                                 </button>
-                            </a>
+                            </a> */}
                         </div>
                         <div className="flex flex-wrap justify-center items-center gap-4 md:gap-8 pt-8 border-t border-white/10 text-sm md:text-base font-medium text-gray-300">
                             <div className="flex items-center"><CheckCircle2 className="w-5 h-5 text-[#FE344C] mr-2" /> Autonomous AI Agent Development</div>

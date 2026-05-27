@@ -22,6 +22,7 @@ const SERVICES = [
     icon: <Palette className="h-6 w-6" />,
     image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&auto=format&fit=crop&q=80",
     description: "Crafting beautiful, intuitive digital experiences.",
+    href: "/design-creative-services",
     childServices: [
       "Website Design",
       "Graphic Design",
@@ -38,6 +39,7 @@ const SERVICES = [
     icon: <Code className="h-6 w-6" />,
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=80",
     description: "Building robust, scalable applications and systems.",
+    href: "/development-technology-services",
     childServices: [
       "Mobile App Development",
       "eCommerce App Development",
@@ -54,6 +56,7 @@ const SERVICES = [
     icon: <TrendingUp className="h-6 w-6" />,
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80",
     description: "Data-driven strategies to scale your business.",
+    href: "/Marketing-Growth",
     childServices: [
       "Digital Marketing",
       "Performance Marketing",
@@ -104,7 +107,7 @@ const ServicesSection = () => {
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-300" />
-                
+
                 {/* Top Badges & Icons */}
                 <div className="absolute top-4 left-4">
                   <Badge className="bg-[#FE344C] hover:bg-[#FE344C]/90 text-white font-bold tracking-wider uppercase shadow-lg px-3 py-1 text-xs">
@@ -142,7 +145,7 @@ const ServicesSection = () => {
 
                 {/* Buttons Bottom */}
                 <div className="flex flex-row gap-2.5 mt-auto w-full items-stretch">
-                  <Link href="/about" className="flex-1">
+                  <Link href={service.href} className="flex-1">
                     <Button variant="outline" className="w-full h-11 border-gray-300 text-gray-700 hover:text-[#02154F] hover:border-[#02154F] font-bold text-[11px] sm:text-xs md:text-sm whitespace-nowrap px-1.5 flex items-center justify-center gap-1">
                       View Details
                       <ArrowRight className="w-3.5 h-3.5 shrink-0" />

@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 
 const CtaSection = () => {
   const handleClick = useCallback(() => {
-    window.location.href = "/#demo-section";
+    window.location.href = "/request-callback";
   }, []);
 
   return (

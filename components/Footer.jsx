@@ -126,14 +126,14 @@ const Footer = () => {
               Digital Marketing
             </h4>
             <ul className="space-y-3.5 text-sm text-gray-400 font-medium">
-              <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">SEO Services</Link></li>
-              <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">Social Media Marketing</Link></li>
-              <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">Pay Per Click Services</Link></li>
-              <li><Link href="#" className="hover:text-[#FE344C] transition-colors">AEO Services</Link></li>
-              <li><Link href="/application-development-service" className="hover:text-[#FE344C] transition-colors">Hire detective experts</Link></li>
-              <li><Link href="/request-callback" className="hover:text-[#FE344C] transition-colors">Lead Generation</Link></li>
-              <li><Link href="/request-callback" className="hover:text-[#FE344C] transition-colors">Performance Marketing</Link></li>
-              <li><Link href="/request-callback" className="hover:text-[#FE344C] transition-colors">CRO Expert</Link></li>
+              <li><Link href="/seo" className="hover:text-[#FE344C] transition-colors">SEO Services</Link></li>
+              <li><Link href="/social-media-marketing" className="hover:text-[#FE344C] transition-colors">Social Media Marketing</Link></li>
+              <li><Link href="/ppc" className="hover:text-[#FE344C] transition-colors">Pay Per Click Services</Link></li>
+              <li><Link href="/aeo" className="hover:text-[#FE344C] transition-colors">AEO Services</Link></li>
+              <li><Link href="#" className="hover:text-[#FE344C] transition-colors">Hire detective experts</Link></li>
+              <li><Link href="/lead-generation" className="hover:text-[#FE344C] transition-colors">Lead Generation</Link></li>
+              <li><Link href="/performance-marketing" className="hover:text-[#FE344C] transition-colors">Performance Marketing</Link></li>
+              <li><Link href="/cro-specialist" className="hover:text-[#FE344C] transition-colors">CRO Expert</Link></li>
             </ul>
 
             {/* Social Icons Row */}
@@ -161,14 +161,14 @@ const Footer = () => {
               Our Packages
             </h4>
             <ul className="space-y-3.5 text-sm text-gray-400 font-medium">
-              <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">SEO Service Package</Link></li>
-              <li><Link href="#" className="hover:text-[#FE344C] transition-colors">Social Media Marketing Packages</Link></li>
-              <li><Link href="#" className="hover:text-[#FE344C] transition-colors">PPC service Package</Link></li>
+              <li><Link href="/seo" className="hover:text-[#FE344C] transition-colors">SEO Service Package</Link></li>
+              <li><Link href="/social-media-marketing" className="hover:text-[#FE344C] transition-colors">Social Media Marketing Packages</Link></li>
+              <li><Link href="" className="hover:text-[#FE344C] transition-colors">PPC service Package</Link></li>
               <li><Link href="#" className="hover:text-[#FE344C] transition-colors">Static Website Package</Link></li>
               <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">Dynamic Website Package</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">E-commerce Website Package</Link></li>
-              <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">Logo Design Package</Link></li>
-              <li><Link href="/digital-marketing-service" className="hover:text-[#FE344C] transition-colors">Mobile App Development Package</Link></li>
+              <li><Link href="/ecommerce-development" className="hover:text-[#FE344C] transition-colors">E-commerce Website Package</Link></li>
+              <li><Link href="/logo-design" className="hover:text-[#FE344C] transition-colors">Logo Design Package</Link></li>
+              <li><Link href="/mobile-app-development" className="hover:text-[#FE344C] transition-colors">Mobile App Development Package</Link></li>
             </ul>
           </div>
 
@@ -178,19 +178,19 @@ const Footer = () => {
               Software Development
             </h4>
             <ul className="space-y-3.5 text-sm text-gray-400 font-medium">
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">School Management Software</Link></li>
-              <li><Link href="/custom-software-development" className="hover:text-[#FE344C] transition-colors">HRMS Management Software</Link></li>
-              <li><Link href="/custom-software-development" className="hover:text-[#FE344C] transition-colors">Hotel Management Software</Link></li>
-              <li><Link href="/custom-software-development" className="hover:text-[#FE344C] transition-colors">eCommerce Software</Link></li>
-              <li><Link href="/custom-software-development" className="hover:text-[#FE344C] transition-colors">CRM Software</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Learning Management Software</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Stock Management Software</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Hospital Management Software</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Clinic Management Software</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Medical CRM</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Healthcare ERP</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">Lab Management System</Link></li>
-              <li><Link href="/website-design-service" className="hover:text-[#FE344C] transition-colors">SaaS Development</Link></li>
+              <li><Link href="/school-management-software" className="hover:text-[#FE344C] transition-colors">School Management Software</Link></li>
+              <li><Link href="/hrms-software" className="hover:text-[#FE344C] transition-colors">HRMS Management Software</Link></li>
+              <li><Link href="/hotel-management-software" className="hover:text-[#FE344C] transition-colors">Hotel Management Software</Link></li>
+              <li><Link href="/ecommerce" className="hover:text-[#FE344C] transition-colors">eCommerce Software</Link></li>
+              <li><Link href="/crm-software" className="hover:text-[#FE344C] transition-colors">CRM Software</Link></li>
+              <li><Link href="/lms-software" className="hover:text-[#FE344C] transition-colors">Learning Management Software</Link></li>
+              <li><Link href="/stock-management-software" className="hover:text-[#FE344C] transition-colors">Stock Management Software</Link></li>
+              <li><Link href="/hospital-management-software" className="hover:text-[#FE344C] transition-colors">Hospital Management Software</Link></li>
+              <li><Link href="/clinic-management-software" className="hover:text-[#FE344C] transition-colors">Clinic Management Software</Link></li>
+              <li><Link href="/medical-crm" className="hover:text-[#FE344C] transition-colors">Medical CRM</Link></li>
+              <li><Link href="/healthcare-erp" className="hover:text-[#FE344C] transition-colors">Healthcare ERP</Link></li>
+              <li><Link href="/lab-management-system" className="hover:text-[#FE344C] transition-colors">Lab Management System</Link></li>
+              <li><Link href="/saas-development" className="hover:text-[#FE344C] transition-colors">SaaS Development</Link></li>
 
 
 
@@ -269,7 +269,7 @@ const Footer = () => {
         </div>
 
         {/* ================= TRUST / EXTRA ROW (Certifications & docs) ================= */}
-        <div className="flex flex-col md:flex-row justify-between items-center gap-8 py-8 border-t border-gray-800/80">
+        {/* <div className="flex flex-col md:flex-row justify-between items-center gap-8 py-8 border-t border-gray-800/80">
           <div>
             <Link
               href="/pricing"
@@ -299,23 +299,23 @@ const Footer = () => {
               </div>
             ))}
           </div>
-        </div>
+        </div> */}
 
         {/* ================= EXTRA LINKS DIVIDER (SEO Keyword Links) ================= */}
-        <div className="border-t border-gray-800/80 py-8 space-y-4">
+        {/* <div className="border-t border-gray-800/80 py-8 space-y-4"> */}
 
-          {/* Location Links */}
-          <div className="text-left text-xs md:text-[13px] leading-relaxed text-gray-400 font-medium">
-            {SEO_LOCATIONS.map((loc, index) => (
+        {/* Location Links */}
+        {/* <div className="text-left text-xs md:text-[13px] leading-relaxed text-gray-400 font-medium"> */}
+        {/* {SEO_LOCATIONS.map((loc, index) => (
               <span key={loc}>
                 <Link href="#" className="hover:text-[#FE344C] transition-colors">{loc}</Link>
                 {index < SEO_LOCATIONS.length - 1 && <span className="mx-2 text-gray-800">|</span>}
               </span>
             ))}
-          </div>
+          </div> */}
 
-          {/* Grouped SEO Links */}
-          {SEO_GROUPS.map((group) => (
+        {/* Grouped SEO Links */}
+        {/* {SEO_GROUPS.map((group) => (
             <div key={group.title} className="text-left text-xs md:text-[13px] leading-relaxed text-gray-400 font-medium">
               <span className="font-bold text-gray-300 mr-2 uppercase">{group.title}:</span>
               {group.links.map((link, idx) => (
@@ -325,9 +325,9 @@ const Footer = () => {
                 </span>
               ))}
             </div>
-          ))}
+          ))} */}
 
-        </div>
+        {/* </div> */}
 
         {/* ================= BOTTOM ROW: Copyright & Socials ================= */}
         <div className="border-t border-gray-800/80 pt-8 flex flex-col md:flex-row justify-between items-center gap-6 text-sm md:text-base text-gray-400">
@@ -343,7 +343,7 @@ const Footer = () => {
               <Link href="/sitemap" className="hover:text-white transition-colors">Sitemap</Link>
             </div>
           </div>
-          <div className="flex items-center gap-4">
+          {/* <div className="flex items-center gap-4">
             <span className="text-gray-400 font-semibold text-xs md:text-sm uppercase tracking-wider">Follow us on:</span>
             <div className="flex items-center gap-2">
               <Link href="https://www.linkedin.com/company/scriza/" className="w-9 h-9 rounded-lg border border-gray-800 bg-[#0e0e13] flex items-center justify-center text-gray-400 hover:text-white hover:border-[#FE344C] transition-all">
@@ -358,7 +358,7 @@ const Footer = () => {
                 </svg>
               </Link>
             </div>
-          </div>
+          </div> */}
         </div>
 
       </div>

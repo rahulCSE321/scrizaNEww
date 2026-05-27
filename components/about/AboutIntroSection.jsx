@@ -7,14 +7,14 @@ import { ArrowRight } from "lucide-react";
 
 const AboutIntroSection = () => {
   const handleContactClick = useCallback(() => {
-    window.location.href = "/#contact";
+    window.location.href = "/contact";
   }, []);
 
   return (
     <section className="py-20 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-          
+
           {/* Text Content */}
           <div className="space-y-8">
             <div className="space-y-6">
@@ -46,6 +46,7 @@ const AboutIntroSection = () => {
             >
               Contact Us
               <ArrowRight className="ml-2 h-5 w-5" />
+
             </Button>
           </div>
 

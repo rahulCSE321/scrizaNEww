@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import Image from "next/image";
 
 const portfolioData = [
   {
@@ -81,6 +80,7 @@ export default function PortfolioSection() {
   return (
     <section className="pt-16 md:pt-24 pb-8 md:pb-12 bg-white relative">
       <div className="container mx-auto px-4">
+
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#02154F] mb-4">
@@ -97,8 +97,8 @@ export default function PortfolioSection() {
                 key={tab}
                 onClick={() => setActiveTab(tab)}
                 className={`px-8 py-2.5 rounded-full font-semibold transition-all duration-300 ${activeTab === tab
-                  ? "bg-[#02154F] text-white shadow-lg transform scale-105"
-                  : "bg-white text-gray-600 border-2 border-gray-100 hover:border-[#02154F] hover:text-[#02154F]"
+                    ? "bg-[#02154F] text-white shadow-lg transform scale-105"
+                    : "bg-white text-gray-600 border-2 border-gray-100 hover:border-[#02154F] hover:text-[#02154F]"
                   }`}
               >
                 {tab}
@@ -112,29 +112,35 @@ export default function PortfolioSection() {
           {filteredProjects.slice(0, 3).map((project) => (
             <div
               key={project.id}
-              className="group relative rounded-2xl overflow-hidden shadow-lg border border-gray-100 h-[500px] flex flex-col bg-gray-50 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl"
+              className="relative rounded-3xl overflow-hidden shadow-md border border-gray-100 h-[450px] sm:h-[500px] flex flex-col bg-gray-50"
             >
-              {/* Badge */}
-              <div className="absolute top-4 left-4 z-10">
-                <span className="inline-block bg-gradient-to-r from-[#FE344C] to-[#C10724] text-white text-sm font-bold px-4 py-1.5 rounded-full shadow-md">
+              {/* Category Badge */}
+              <div className="absolute top-5 left-5 z-10">
+                <span className="inline-block bg-[#FE344C] text-white text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full shadow-sm">
                   {project.badge}
                 </span>
               </div>
 
-              {/* Image Container with Scroll on Hover */}
+              {/* Image Container */}
               <div className="relative w-full h-full overflow-hidden">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover object-top transition-transform duration-[5000ms] ease-linear group-hover:object-bottom"
+                  className="w-full h-full object-cover object-top"
                 />
 
-                {/* Overlay on hover */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#02154F]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                  <div className="p-6 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                    <h3 className="text-white font-bold text-xl mb-2">{project.title}</h3>
-                    <div className="h-1 w-12 bg-[#FE344C] rounded-full"></div>
+                {/* Permanent Dark Blue Gradient Overlay (Always Visible) */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#02154F] via-[#02154F]/50 to-transparent opacity-100 flex items-end">
+
+                  {/* Permanent Text Container (Always Visible at bottom) */}
+                  <div className="p-6 w-full">
+                    <h3 className="text-white font-bold text-xl md:text-2xl mb-3">
+                      {project.title}
+                    </h3>
+                    {/* Red Accent Line */}
+                    <div className="h-1 w-14 bg-[#FE344C] rounded-full"></div>
                   </div>
+
                 </div>
               </div>
             </div>
@@ -143,13 +149,14 @@ export default function PortfolioSection() {
 
         {/* View All Button */}
         <div className="text-center">
-          <Link href="/portfolio">
+          <Link href="/website-portfolio">
             <button className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#02154F] to-[#010b2a] hover:from-[#032382] hover:to-[#02154F] text-white font-bold py-3.5 px-8 rounded-full shadow-xl transition-all duration-300 transform hover:scale-105 text-lg group">
               <span>View All Portfolio</span>
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </button>
           </Link>
         </div>
+
       </div>
     </section>
   );

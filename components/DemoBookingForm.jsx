@@ -26,6 +26,7 @@ export default function DemoBookingForm({
     email: "",
     phonenumber: "",
     description: "",
+    source: "",
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -93,7 +94,7 @@ export default function DemoBookingForm({
       crmFormData.append("name", formData.name);
       crmFormData.append("email", formData.email);
       crmFormData.append("phonenumber", formData.phonenumber);
-      crmFormData.append("description", formData.description);
+      crmFormData.append("description", formData.description + (formData.source ? ` | Source: ${formData.source}` : ""));
       crmFormData.append("g-recaptcha-response", recaptchaResponse);
 
       await fetch(
@@ -114,6 +115,7 @@ export default function DemoBookingForm({
         email: "",
         phonenumber: "",
         description: "",
+        source: "",
       });
 
       if (window.grecaptcha && window.sidebarRecaptchaWidgetId !== undefined) {
@@ -294,6 +296,32 @@ export default function DemoBookingForm({
                         {item.label}
                       </SelectItem>
                     ))}
+                  </SelectContent>
+                </Select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  How did you hear of us?*
+                </label>
+                <Select
+                  value={formData.source}
+                  onValueChange={(value) =>
+                    handleSelectChange("source", value)
+                  }
+                  required
+                >
+                  <SelectTrigger className="border-gray-300 focus:border-[#02154F] focus:ring-[#02154F]">
+                    <SelectValue placeholder="---- Select Option ----" />
+                  </SelectTrigger>
+
+                  <SelectContent>
+                    <SelectItem value="Facebook">Facebook</SelectItem>
+                    <SelectItem value="Instagram">Instagram</SelectItem>
+                    <SelectItem value="LinkedIn">LinkedIn</SelectItem>
+                    <SelectItem value="Friends">Friends</SelectItem>
+                    <SelectItem value="Family">Family</SelectItem>
+                    <SelectItem value="Just Dial">Just Dial</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
