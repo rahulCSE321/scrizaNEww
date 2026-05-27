@@ -407,9 +407,9 @@ export default function ModernHeader({ currentPage = "home" }) {
           </div>
 
           {/* Enhanced Mobile Menu */}
-          <div className={`lg:hidden transition-all duration-500 overflow-hidden ${isMenuOpen
-            ? 'max-h-screen opacity-100 visible'
-            : 'max-h-0 opacity-0 invisible'
+          <div className={`lg:hidden transition-all duration-500 ${isMenuOpen
+            ? 'max-h-[calc(100vh-5rem)] opacity-100 visible overflow-y-auto'
+            : 'max-h-0 opacity-0 invisible overflow-hidden'
             }`}>
             <div className="py-6 border-t border-gray-200/50 bg-gradient-to-b from-transparent to-gray-50/50">
               <nav className="flex flex-col space-y-4">
@@ -433,44 +433,51 @@ export default function ModernHeader({ currentPage = "home" }) {
                   </button>
 
                   {/* Mobile Services Content */}
-                  <div className={`overflow-hidden transition-all duration-300 ${activeDropdown === 'services' ? 'max-h-[70vh] opacity-100 overflow-y-auto' : 'max-h-0 opacity-0'
+                  <div className={`overflow-hidden transition-all duration-300 ${activeDropdown === 'services' ? 'max-h-[3000px] opacity-100' : 'max-h-0 opacity-0'
                     }`}>
                     <div className="pl-4 pr-4 pb-4 space-y-6 mt-2">
                       <div className="space-y-4">
-                        <ServiceCategory title="Design Services">
+                        <ServiceCategory title="Design And Creative">
                           <ServiceLink href="/web-design" onClick={handleMobileLinkClick}>Web Design</ServiceLink>
-                          <ServiceLink href="/web-development" onClick={handleMobileLinkClick}>Web Development</ServiceLink>
-                          <ServiceLink href="/responsive-web-design" onClick={handleMobileLinkClick}>Responsive Web Design</ServiceLink>
-                          <ServiceLink href="/graphics-design" onClick={handleMobileLinkClick}>Graphics Design</ServiceLink>
                           <ServiceLink href="/logo-design" onClick={handleMobileLinkClick}>Logo Design</ServiceLink>
-                        </ServiceCategory>
-
-                        <ServiceCategory title="Internet Marketing">
-                          <ServiceLink href="/seo" onClick={handleMobileLinkClick}>Search Engine Optimisation (SEO)</ServiceLink>
-                          <ServiceLink href="/aeo" onClick={handleMobileLinkClick}>Answer Engine Optimisation (AEO)</ServiceLink>
-                          <ServiceLink href="/geo" onClick={handleMobileLinkClick}>Generative Engine Optimisation (GEO)</ServiceLink>
-                          <ServiceLink href="/smm" onClick={handleMobileLinkClick}>SMM Social Media Marketing (SMM)</ServiceLink>
-                          <ServiceLink href="/sem" onClick={handleMobileLinkClick}>Search Engine Marketing (SEM)</ServiceLink>
-                          <ServiceLink href="/ppc" onClick={handleMobileLinkClick}>Pay Per Click(PPC)</ServiceLink>
-                          <ServiceLink href="/cro-specialist" onClick={handleMobileLinkClick}>CRO Specialist(Conversion Rate Optimisation)</ServiceLink>
-                          <ServiceLink href="/influencer-marketing" onClick={handleMobileLinkClick}>Influencer Marketing</ServiceLink>
-                          <ServiceLink href="/branding-network" onClick={handleMobileLinkClick}>Branding Network</ServiceLink>
-                          <ServiceLink href="/content-marketing" onClick={handleMobileLinkClick}>Content Marketing</ServiceLink>
-                          <ServiceLink href="/online-reputation-management" onClick={handleMobileLinkClick}>Online Reputation Management</ServiceLink>
-                          <ServiceLink href="/lead-generation" onClick={handleMobileLinkClick}>Lead Generation</ServiceLink>
+                          <ServiceLink href="/ui-ux-design" onClick={handleMobileLinkClick}>UI/UX Design</ServiceLink>
+                          <ServiceLink href="/video-production" onClick={handleMobileLinkClick}>Video Production</ServiceLink>
+                          <ServiceLink href="/social-media-creatives" onClick={handleMobileLinkClick}>Social Media Creatives</ServiceLink>
+                          <ServiceLink href="/motion-graphics" onClick={handleMobileLinkClick}>Motion Graphics</ServiceLink>
                         </ServiceCategory>
 
                         <ServiceCategory title="AI Services">
                           <ServiceLink href="/ai-automation-services" onClick={handleMobileLinkClick}>AI Automation Services</ServiceLink>
+                          <ServiceLink href="/ai-transformation-services" onClick={handleMobileLinkClick}>AI transformation Services</ServiceLink>
+                          <ServiceLink href="/agentic-ai-services" onClick={handleMobileLinkClick}>Agentic AI Services</ServiceLink>
+                          <ServiceLink href="/ai-ivr-development" onClick={handleMobileLinkClick}>AI IVR Services</ServiceLink>
+                        </ServiceCategory>
+
+                        <ServiceCategory title="Marketing & Growth">
+                          <ServiceLink href="/digital-marketing" onClick={handleMobileLinkClick}>Digital Marketing</ServiceLink>
+                          <ServiceLink href="/lead-generation" onClick={handleMobileLinkClick}>Lead Generation</ServiceLink>
+                          <ServiceLink href="/social-media-marketing" onClick={handleMobileLinkClick}>Social Media Marketing (SMM)</ServiceLink>
+                          <ServiceLink href="/seo" onClick={handleMobileLinkClick}>Search Engine Optimisation (SEO)</ServiceLink>
+                          <ServiceLink href="/aeo" onClick={handleMobileLinkClick}>Answer Engine Optimisation (AEO)</ServiceLink>
+                          <ServiceLink href="/geo" onClick={handleMobileLinkClick}>Generative Engine Optimisation (GEO)</ServiceLink>
+                          <ServiceLink href="/sem" onClick={handleMobileLinkClick}>Search Engine Marketing (SEM)</ServiceLink>
+                          <ServiceLink href="/cro-specialist" onClick={handleMobileLinkClick}>Conversion Rate Optimisation Specialist (CRO)</ServiceLink>
+                          <ServiceLink href="/performance-marketing" onClick={handleMobileLinkClick}>Performance Marketing</ServiceLink>
+                          <ServiceLink href="/influencer-marketing" onClick={handleMobileLinkClick}>Influencer Marketing</ServiceLink>
+                          <ServiceLink href="/branding-network" onClick={handleMobileLinkClick}>Branding Network</ServiceLink>
+                          <ServiceLink href="/content-marketing" onClick={handleMobileLinkClick}>Content Marketing</ServiceLink>
+                          <ServiceLink href="/orm" onClick={handleMobileLinkClick}>Online Reputation Management</ServiceLink>
                         </ServiceCategory>
 
                         <ServiceCategory title="Custom Software Development">
+                          <ServiceLink href="/mobile-app-development" onClick={handleMobileLinkClick}>Mobile App Development</ServiceLink>
+                          <ServiceLink href="/saas-development" onClick={handleMobileLinkClick}>SaaS Development</ServiceLink>
                           <ServiceLink href="/hotel-management-software" onClick={handleMobileLinkClick}>Hotel Management Software</ServiceLink>
-                          <ServiceLink href="/crm" onClick={handleMobileLinkClick}>CRM Software</ServiceLink>
+                          <ServiceLink href="/crm-software" onClick={handleMobileLinkClick}>CRM Software</ServiceLink>
                           <ServiceLink href="/school-management-software" onClick={handleMobileLinkClick}>School Management Software</ServiceLink>
                           <ServiceLink href="/hrms-software" onClick={handleMobileLinkClick}>HRMS Management Software</ServiceLink>
-                          <ServiceLink href="/lms-software" onClick={handleMobileLinkClick}>LMS Software</ServiceLink>
-                          <ServiceLink href="/ecommerce-website" onClick={handleMobileLinkClick}>E-Commerce Website</ServiceLink>
+                          <ServiceLink href="/lms-software" onClick={handleMobileLinkClick}>Learning Management System</ServiceLink>
+                          <ServiceLink href="/ecommerce-development" onClick={handleMobileLinkClick}>E-Commerce Website</ServiceLink>
                           <ServiceLink href="/stock-management-software" onClick={handleMobileLinkClick}>Stock Management Software</ServiceLink>
                           <ServiceLink href="/hospital-management-software" onClick={handleMobileLinkClick}>Hospital Management Software (HMS)</ServiceLink>
                           <ServiceLink href="/clinic-management-software" onClick={handleMobileLinkClick}>Clinic Management Software</ServiceLink>
@@ -496,30 +503,30 @@ export default function ModernHeader({ currentPage = "home" }) {
                   </button>
 
                   {/* Mobile Expertise Content */}
-                  <div className={`overflow-hidden transition-all duration-300 ${activeDropdown === 'expertise' ? 'max-h-[70vh] opacity-100 overflow-y-auto' : 'max-h-0 opacity-0'
+                  <div className={`overflow-hidden transition-all duration-300 ${activeDropdown === 'expertise' ? 'max-h-[3000px] opacity-100' : 'max-h-0 opacity-0'
                     }`}>
                     <div className="pl-4 pr-4 pb-4 space-y-6 mt-2">
                       <div className="space-y-4">
                         <ServiceCategory title="Industries">
-                          <ExpertiseLink href="/industries/retail" onClick={handleMobileLinkClick}>Retail</ExpertiseLink>
-                          <ExpertiseLink href="/industries/manufacturing" onClick={handleMobileLinkClick}>Manufacturing</ExpertiseLink>
-                          <ExpertiseLink href="/industries/restaurant" onClick={handleMobileLinkClick}>Restaurant</ExpertiseLink>
-                          <ExpertiseLink href="/industries/healthcare" onClick={handleMobileLinkClick}>Healthcare</ExpertiseLink>
-                          <ExpertiseLink href="/industries/legal" onClick={handleMobileLinkClick}>Legal</ExpertiseLink>
-                          <ExpertiseLink href="/industries/automotive" onClick={handleMobileLinkClick}>Automotive</ExpertiseLink>
-                          <ExpertiseLink href="/industries/real-estate" onClick={handleMobileLinkClick}>Real Estate</ExpertiseLink>
-                          <ExpertiseLink href="/industries/food" onClick={handleMobileLinkClick}>Food</ExpertiseLink>
-                          <ExpertiseLink href="/industries/hospitality" onClick={handleMobileLinkClick}>Hospitality</ExpertiseLink>
-                          <ExpertiseLink href="/industries/entertainment" onClick={handleMobileLinkClick}>Entertainment</ExpertiseLink>
-                          <ExpertiseLink href="/industries/sports" onClick={handleMobileLinkClick}>Sports</ExpertiseLink>
-                          <ExpertiseLink href="/industries/fashion" onClick={handleMobileLinkClick}>Fashion</ExpertiseLink>
-                          <ExpertiseLink href="/industries/saas" onClick={handleMobileLinkClick}>SaaS</ExpertiseLink>
-                          <ExpertiseLink href="/industries/cybersecurity" onClick={handleMobileLinkClick}>Cybersecurity</ExpertiseLink>
-                          <ExpertiseLink href="/industries/finance" onClick={handleMobileLinkClick}>Finance</ExpertiseLink>
-                          <ExpertiseLink href="/industries/ecommerce" onClick={handleMobileLinkClick}>E-commerce</ExpertiseLink>
+                          <ExpertiseLink href="/retail" onClick={handleMobileLinkClick}>Retail</ExpertiseLink>
+                          <ExpertiseLink href="/manufacturing" onClick={handleMobileLinkClick}>Manufacturing</ExpertiseLink>
+                          <ExpertiseLink href="/restaurant" onClick={handleMobileLinkClick}>Restaurant</ExpertiseLink>
+                          <ExpertiseLink href="/healthcare" onClick={handleMobileLinkClick}>Healthcare</ExpertiseLink>
+                          <ExpertiseLink href="/legal" onClick={handleMobileLinkClick}>Legal</ExpertiseLink>
+                          <ExpertiseLink href="/automotive" onClick={handleMobileLinkClick}>Automotive</ExpertiseLink>
+                          <ExpertiseLink href="/real-estate" onClick={handleMobileLinkClick}>Real Estate</ExpertiseLink>
+                          <ExpertiseLink href="/tour-and-travel" onClick={handleMobileLinkClick}>Tour & Travel</ExpertiseLink>
+                          <ExpertiseLink href="/hospitality" onClick={handleMobileLinkClick}>Hospitality</ExpertiseLink>
+                          <ExpertiseLink href="/entertainment" onClick={handleMobileLinkClick}>Entertainment</ExpertiseLink>
+                          <ExpertiseLink href="/sports" onClick={handleMobileLinkClick}>Sports</ExpertiseLink>
+                          <ExpertiseLink href="/fashion" onClick={handleMobileLinkClick}>Fashion</ExpertiseLink>
+                          <ExpertiseLink href="/SaaS" onClick={handleMobileLinkClick}>SaaS</ExpertiseLink>
+                          <ExpertiseLink href="/cybersecurity" onClick={handleMobileLinkClick}>Cybersecurity</ExpertiseLink>
+                          <ExpertiseLink href="/finance" onClick={handleMobileLinkClick}>Finance</ExpertiseLink>
+                          <ExpertiseLink href="/ecommerce" onClick={handleMobileLinkClick}>E-commerce</ExpertiseLink>
                         </ServiceCategory>
 
-                        <ServiceCategory title="Locations">
+                        <ServiceCategory title="Growth Solutions">
                           <ExpertiseLink href="/locations/austin" onClick={handleMobileLinkClick}>SEO Services</ExpertiseLink>
                           <ExpertiseLink href="/locations/dallas" onClick={handleMobileLinkClick}>Website Development</ExpertiseLink>
                           <ExpertiseLink href="/locations/houston" onClick={handleMobileLinkClick}>Social Media Marketing</ExpertiseLink>
@@ -545,13 +552,13 @@ export default function ModernHeader({ currentPage = "home" }) {
                   </button>
 
                   {/* Mobile Portfolio Content */}
-                  <div className={`overflow-hidden transition-all duration-300 ${activeDropdown === 'portfolio' ? 'max-h-[30vh] opacity-100 overflow-y-auto' : 'max-h-0 opacity-0'
+                  <div className={`overflow-hidden transition-all duration-300 ${activeDropdown === 'portfolio' ? 'max-h-[1000px] opacity-100' : 'max-h-0 opacity-0'
                     }`}>
                     <div className="pl-4 pr-4 pb-4 space-y-4 mt-2">
                       <ul className="space-y-3 list-none">
-                        <ExpertiseLink href="/website-portfolio" onClick={handleMobileLinkClick}>Website Portfolio</ExpertiseLink>
-                        <ExpertiseLink href="/logo-portfolio" onClick={handleMobileLinkClick}>Logo Portfolio</ExpertiseLink>
-                        <ExpertiseLink href="/our-works" onClick={handleMobileLinkClick}>Our Works</ExpertiseLink>
+                        <ExpertiseLink href="/website-portfolio" onClick={handleMobileLinkClick}>Website portfolio</ExpertiseLink>
+                        <ExpertiseLink href="/logo-portfolio" onClick={handleMobileLinkClick}>Logo portfolio</ExpertiseLink>
+                        {/* <ExpertiseLink href="/our-works" onClick={handleMobileLinkClick}>Our Works</ExpertiseLink> */}
                         <ExpertiseLink href="/case-studies" onClick={handleMobileLinkClick}>Case Studies</ExpertiseLink>
                         <ExpertiseLink href="/testimonials" onClick={handleMobileLinkClick}>Testimonials</ExpertiseLink>
                       </ul>
